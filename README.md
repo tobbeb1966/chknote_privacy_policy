@@ -1,0 +1,1 @@
+# chknote_privacy_policy
